@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude Code plugins by JCodesMore",
-    "version": "1.11.0"
+    "version": "1.11.1"
   },
   "plugins": [
     {
@@ -15,8 +15,8 @@
         "source": "url",
         "url": "https://github.com/JCodesMore/youtube-for-ai-agents.git"
       },
-      "description": "YouTube tools — search, transcripts, video info, channel browsing, playlists",
-      "version": "0.2.0",
+      "description": "Your AI agent watches YouTube: search, transcripts in any language, video details, on-screen frames, comments, channels, playlists, downloads, clips and reels. No API key.",
+      "version": "0.3.0",
       "strict": true
     },
     {
