@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude Code plugins by JCodesMore",
-    "version": "1.11.7"
+    "version": "1.11.8"
   },
   "plugins": [
     {
@@ -86,7 +86,7 @@
         "url": "https://github.com/JCodesMore/agent-recall.git"
       },
       "description": "Let your AI agents find and read any past conversation from Claude Code, Codex, OpenCode and Cursor.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "strict": true
     }
   ]
